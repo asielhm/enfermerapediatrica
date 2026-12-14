@@ -1,0 +1,67 @@
+@font-face{font-family:Nunito;src:url(nunito4.woff);font-weight:600}
+@font-face{font-family:Nunito;src:url(nunito6.woff);font-weight:800}
+@font-face{font-family:Caveat;src:url(caveat0.woff);font-weight:700}
+@font-face{font-family:Fraunces;src:url(fraunces2.woff);font-weight:550}
+*{box-sizing:border-box}
+body{--ink:#0b305f;margin:0;background:#fff9f1;color:var(--ink);font:600 18px/1.4 Nunito,sans-serif}
+.wrap{width:min(86%,1190px);margin:auto}
+header,nav,.logo,.label,.button,.info p{display:flex;align-items:center}
+header{justify-content:space-between;padding:24px 0}
+nav{gap:3vw;font-size:16px}
+a{color:inherit;text-decoration:none;font-weight:800}
+nav a:hover{text-decoration:underline 3px #efa5ca;text-underline-offset:6px}
+.logo,em{font:700 54px/.95 Caveat,cursive}
+.logo svg{color:#c889ce;width:29px;height:29px;margin:-12px 12px 0 4px}
+.logo span{font:800 15px/1.1 Nunito}
+.button{display:inline-flex;gap:11px;background:var(--ink);color:white;border-radius:40px;padding:17px 27px;transition:background .2s,color .2s}
+.button svg{width:25px;height:25px}
+.small{background:transparent;border:1.6px solid var(--ink);color:inherit;font-size:16px;padding:10px 21px}
+.small svg{width:21px;height:21px}
+.button:hover{background:#244b82;color:white}
+.hero,.info{display:grid;grid-template-columns:47% 53%;align-items:center}
+.hero{padding:clamp(30px,3vw,48px) 0 25px}
+.hero img{width:100%;aspect-ratio:1254/1254;object-fit:contain}
+.hero p{font-size:clamp(19px,1.65vw,24px);margin:1.35em 0 1.1em}
+.hero .label{gap:10px;font-size:clamp(12px,1vw,15px);letter-spacing:.11em;text-transform:uppercase;font-weight:800;margin:0 0 1.5em}
+.label svg{width:32px;height:32px}
+h1,h2{margin:0;font:550 clamp(60px,6.9vw,96px)/.99 Fraunces,serif;letter-spacing:-.045em}
+em{font-size:1.17em;letter-spacing:-.04em;display:inline-block;position:relative;white-space:nowrap}
+h1 em{transform:rotate(-4deg);line-height:.92}
+h1 em:after{content:"";position:absolute;left:1%;width:99%;height:.14em;border-top:.065em solid #f6b8d7;border-radius:50%;bottom:-.15em;transform:rotate(1deg)}
+h1 svg{position:absolute;width:.57em;height:.57em;left:108%;top:28%;color:#ea8eba;transform:rotate(14deg)}
+.wave{width:100%;height:6vw;display:block;margin-bottom:-1px}
+#cuidados{background:#eef0ff}
+.wave{background:#fff9f1}
+.info{padding:80px 0 100px;grid-template-columns:54% 46%}
+h2{font-size:clamp(36px,3.55vw,54px);line-height:1.15}
+.info p{margin:0;gap:24px;padding:22px 0;font-size:clamp(19px,1.55vw,24px)}
+.info p+p{border-top:1px solid #bec9df}
+.info svg{width:42px;height:42px;flex:none;color:#c283bd}
+footer{text-align:center;padding:96px 6% 55px}
+footer .button{margin:36px 0 10px}
+footer p{font-size:16px}
+@media(max-width:850px){
+header{flex-wrap:wrap;padding:16px 0}
+nav{order:3;width:100%;justify-content:center;gap:6vw;padding-top:20px;font-size:15px}
+.hero,.info{grid-template-columns:100%;max-width:550px}
+.hero{text-align:center;gap:32px;padding-bottom:5px}
+.label{justify-content:center}
+h1{font-size:clamp(48px,13.8vw,80px)}
+.hero img{width:94%;margin:auto}
+.info{padding:56px 0;gap:24px}
+footer{padding:60px 4% 30px}
+}
+@media(max-width:520px){
+.wrap{width:90%}
+.logo{font-size:38px}
+.logo svg{width:19px;margin-right:6px}
+.logo span{font-size:12px}
+.button{font-size:16px;padding:14px 21px}
+.small{font-size:13px;gap:5px;padding:9px 11px}
+.small svg{width:18px;height:18px}
+.hero .label{font-size:clamp(10px,2.9vw,12px);letter-spacing:.06em;gap:6px}
+.label svg{width:25px}
+.info p{gap:15px}
+h2{font-size:8.4vw}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
